@@ -18,8 +18,8 @@ DBD += pi3.dbd
 # specify all source files to be compiled and added to the library
 pi3_SRCS += main.cpp pi3controller.cpp pi3axis.cpp e816axis.cpp
 
-mc100_LIBS += motor asyn
-mc100_LIBS += $(EPICS_BASE_IOC_LIBS)
+pi3_LIBS += motor asyn
+pi3_LIBS += $(EPICS_BASE_IOC_LIBS)
 
 #===========================
 
